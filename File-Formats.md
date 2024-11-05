@@ -12,9 +12,9 @@ The name of each formats is usually based on the first 4 characters in the file'
 ### Sprites
 * [[WAN]]: General purpose sprite data
 * [[WAT]]
-* _/MONSTER_[[m_attack.bin]] : 
-* _/MONSTER_[[m_ground.bin]] : Entity sprites to use outside dungeons.
-* _/MONSTER_[[monster.bin]]  : 
+* _/MONSTER/_[[m_attack.bin]] : 
+* _/MONSTER/_[[m_ground.bin]] : Entity sprites to use outside dungeons.
+* _/MONSTER/_[[monster.bin]]  : 
 
 ### Effects
 * [[WTE]]
