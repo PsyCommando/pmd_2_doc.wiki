@@ -1,29 +1,34 @@
-List of file formats used in the game and link to the appropriate page.
+List of file formats, and files with unique formats/purposes used in the game and link to the appropriate page.
+The name of each formats is usually based on the first 4 characters in the file's header, or it's file extension.
 
 ## General Purpose
-* [[SIR0]]
-* [[AT4PX]]
-* [[AT4PN]]
-* [[PKDPX]]
+* [[SIR0]] : Wrapper for translating pointer addresses of wrapped data.
+* [[AT4PX]] : Image data compressed container.
+* [[AT4PN]] : Image data compressed container.
+* [[PKDPX]] : Misc data compressed container.
 
 ## Graphics
 
 ### Sprites
-* [[WAN]]
+* [[WAN]]: General purpose sprite data
 * [[WAT]]
+* _/MONSTER_[[m_attack.bin]] : 
+* _/MONSTER_[[m_ground.bin]] : Entity sprites to use outside dungeons.
+* _/MONSTER_[[monster.bin]]  : 
 
 ### Effects
 * [[WTE]]
+* [[WTU]]
+* [[WBA]]
+* _/EFFECT/_[[effect.bin]]
 
-### Portraits
-* [[kaomado.kao]]
-
-### Backgrounds
+### Backgrounds/Tilemaps
 * [[BMA]]
 * [[BPL]]
 * [[BPC]]
 * [[BPA]]
 * [[BGP]]
+* _/DUNGEON/_[[dungeon.bin]]
 
 ### Fonts
 * _/FONT/_[[kanji.dat]]
@@ -38,6 +43,7 @@ List of file formats used in the game and link to the appropriate page.
 * _/FONT/_[[te_sdic.bin]]
 
 ### UI
+* _/FONT/_[[kaomado.kao]] : Entity portraits for dialogue and menu.
 * _/FONT/_[[cursor*.wan]] : UI cursor sprite.
 * _/FONT/_[[frame*.wte]] : UI frame border styles.
 * _/FONT/_[[page_*.wan]]
@@ -45,9 +51,17 @@ List of file formats used in the game and link to the appropriate page.
 * _/FONT/_[[rankmark.w16]]
 
 ## Audio
+* [[SWDL]] : Sample data.
+* [[SMDL]] : Sequenced music.
+* [[SEDL]] : Sequenced sound effects.
 
 ## Scripting
-
+* [[LSD]] : Cutscene script lists(?). 
+* [[SSB]] : Script functions.
+* [[SSA]] : Actor script data.
+* [[SSE]] : Scripted scene contents data.
+* [[SSS]] 
+* _/SCRIPT/COMMON/_[[unionall.ssb]] : Main script file.
 
 ## Statistics
 ### Items
@@ -64,7 +78,6 @@ List of file formats used in the game and link to the appropriate page.
 * _/BALANCE/_[[m_level.bin]] : Pokemon level-up data
 ### Entities Data
 * _/BALANCE/_[[monster.md]] : Entity data for each spawnable pokemon in dungeon + unique cutscene entities.
-### Boss Data
 ### Dungeon Generation Data
 * _/BALANCE/_[[mappa_s.bin]] (sora/sky?) : Dungeon gen level data, spawn lists, etc
 * _/BALANCE/_[[mappa_t.bin]] (toki/time?)
